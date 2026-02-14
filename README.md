@@ -1,0 +1,2 @@
+# Detalle
+Detalle especial
